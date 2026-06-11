@@ -13,3 +13,4 @@ public class WordCounter {
         System.out.println("Simvol sayı (boşluqsuz): " + charCount);
     }
 }
+//branch changed
